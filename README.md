@@ -1,2 +1,0 @@
-# memedin
-sdd
